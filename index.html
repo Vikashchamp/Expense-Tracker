@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+
+    .abc{
+        background-color: rgb(219, 104, 104);
+        fit-content: cover;
+        padding: 20px;
+        margin: 15px;
+        color: rgb(249, 247, 247);
+        text-align: center;
+    }
+
+    .abc h1{
+        font-size: 50px;
+        letter-spacing: 0.5px;
+        margin-bottom: 5px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    .abc p{
+        font-size: 25px;
+        letter-spacing: 0.4px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .summary{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        margin: 5px;
+        gap: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: salmon;
+    }
+
+    .a{
+        text-align: center;
+        font-size: 40px;
+        letter-spacing: 0.5px;
+        margin-bottom: 20px;
+        font-family: garamond, serif;
+    }
+
+    .card text-bg-info mb-3{
+        display: flex;
+        flex-direction: column;  
+        flex: 1;                 
+        max-width: 250px;        
+        background-color: #00cec9; 
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .categories-section {
+      margin: 14px;
+      border: #4BC0C0 solid 1px;
+      background-color: rgb(238, 169, 238);
+    }
+
+    .category-list {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .category-item {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      border-bottom: 2px black;
+    }
+
+    .category-left {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .category-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+    .dot-food {background-color: #FF6384;}
+    .dot-transport {background-color: #36A2EB;}
+    .dot-shopping {background-color: #FFCE56;}
+    .dot-entertainment {background-color: #4BC0C0;}
+
+    .category-left {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .category-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+    .card-title{
+        color: rgb(0, 0, 0);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-align: left;
+        padding: 8px;
+        font-size: 1.5rem;
+        border-color: blanchedalmond;
+        border-radius: 15px;
+        box-shadow: #000000;
+    }
+
+    .card-body{
+        background-color: rgb(255, 255, 255);
+        height: 150px;
+        border: 1px solid rgb(0, 0, 0);
+        border-radius: 10px;;
+    }
+    .card-text{
+        font-size: 13px;
+        color: rgb(170, 153, 153);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-align: left;
+        padding-top: 4px;
+        padding-left: 8px;
+        padding-bottom: 4px;
+    }
+
+    .card-img-top{
+        height: 200px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+    
+    .card-cash{
+        font-size: 18px;
+        color: rgb(255, 0, 0);
+        font-style: solid;
+        font-weight: bolder;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-align: right;
+        padding-right: 8px;
+    }
+
+    body {
+        background-image: url('https://images.unsplash.com/photo-1669951584605-4deba095a87f?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+        background-size: cover;      
+        background-position: center;
+        background-repeat: no-repeat; 
+        background-attachment: fixed;
+   }    
+
+   .nav-item{
+        background-color: rgb(147, 215, 246);
+        padding: 10px;
+        margin: 15px;
+        color: rgb(249, 247, 247);
+        text-align: center;
+    }
+
+    .mno{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 5px;
+        background-color: rgb(147, 215, 246);
+        border:#FF6384 solid 1px;
+        border-radius: 10px;
+    }
+
+    </style>
+</head>
+<body>
+    
+    <div class="abc">
+        <h1>MY EXPENSE TRACKER</h1>
+        <h2>Track your monthly spending</h2>
+    </div>
+
+    <div class="mno">
+    <ul class="nav nav-tabs">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Dashboard</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Transaction History</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Personal Info</a>
+        </li>
+    </ul>
+    </div>
+    <hr>
+    <strong><h1 class="a">Summary of the Track</h1></strong>
+
+    <div class="summary">
+            <div class="card text-bg-info mb-3" style="max-width: 18rem;">
+                <div class="card-header" style="text-align: center;">Card 1</div>
+                <div class="card-icon" style="font-size: 2rem; text-align: center;">💸</div>
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center; font-family: Arial, Helvetica, sans-serif;">    Total Spent    </h5>
+                    </div>
+                    <div class="card-footer" style="text-align: center; font-size: large;"><strong>₹ 20,000</strong></div>
+                </div>
+
+            <div class="card text-bg-info mb-3" style="max-width: 18rem;">
+                <div class="card-header" style="text-align: center;">Card 2</div>
+                        <div class="card-icon" style="font-size: 2rem; text-align: center;">😳</div>
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center; font-family: Arial, Helvetica, sans-serif;">Highest Category</h5>
+                    </div>
+                    <div class="card-footer" style="text-align: center; font-size: large;"><strong>Hostel Requirements</strong></div>
+                </div>
+
+            <div class="card text-bg-info mb-3" style="max-width: 18rem;">
+                <div class="card-header" style="text-align: center;">Card 3</div>
+                        <div class="card-icon" style="font-size: 2rem; text-align: center;">📅</div>
+                    <div class="card-body">
+                        <h5 class="card-title" style="text-align: center; font-family: Arial, Helvetica, sans-serif;">    Current Month    </h5>
+                    </div>
+                    <div class="card-footer" style="text-align: center; font-size: large;"><strong>September</strong></div>
+                </div>
+    </div>
+
+    <section class="categories-section">
+      <p class="section-title" style="font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 15px; font-size: 2rem; padding-top: 10px;">Expense Categories</p><hr>
+      <div class="category-list">
+
+        <div class="category-item">
+          <div class="category-left">
+            <div class="category-dot dot-food"></div>
+            <span class="category-name">Food</span>
+          </div>
+          <span class="category-amount">₹3,200</span>
+        </div>
+
+        <div class="category-item">
+          <div class="category-left">
+            <div class="category-dot dot-transport"></div>
+            <span class="category-name">Transport</span>
+          </div>
+          <span class="category-amount">₹1,800</span>
+        </div>
+
+        <div class="category-item">
+          <div class="category-left">
+            <div class="category-dot dot-shopping"></div>
+            <span class="category-name">Shopping</span>
+          </div>
+          <span class="category-amount">₹4,750</span>
+        </div>
+
+        <div class="category-item">
+          <div class="category-left">
+            <div class="category-dot dot-entertainment"></div>
+            <span class="category-name">Entertainment</span>
+          </div>
+          <span class="category-amount">₹2,700</span>
+        </div>
+
+      </div>
+    </section>
+
+    <p class="section-title" style="font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 15px; font-size: 2rem; padding-top: 10px;">Recent Transactions</p><hr>
+
+
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+    <div class="col">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Grocery Store</h5>
+                <p class="card-cash">- ₹980</p>
+                <p class="card-text">May 18, 2026</p>
+
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1763958470434-bf7f5065cc3b?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Bus Pass Recharge</h5>
+                <p class="card-cash">- ₹980</p>
+                <p class="card-text">May 16, 2026</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1654573817889-296cad084c97?q=80&w=862&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Flipkart Shopping</h5>
+                <p class="card-cash">- ₹4000</p>
+                <p class="card-text">May 15, 2026</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="https://plus.unsplash.com/premium_photo-1718674394245-9f270c5fd2b3?q=80&w=781&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Movie Tickets</h5>
+                <p class="card-cash">- ₹800</p>
+                <p class="card-text">May 14, 2026</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Restaurant Dinner</h5>
+                <p class="card-cash">- ₹1200</p>
+                <p class="card-text">May 13, 2026</p>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1705573369572-e30d26006707?q=80&w=775&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Hostel fees</h5>
+                <p class="card-cash">- ₹15000</p>
+                <p class="card-text">May 10, 2026</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background-color: rgb(219, 104, 104); color: rgb(249, 247, 247);">
+        &copy; 2026 My Expense Tracker &mdash; Personal Finance Dashboard
+    </footer>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</body>
+</html>
